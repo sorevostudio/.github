@@ -25,6 +25,12 @@ This org holds the tools we built for our own work and published. Use them, read
 | [**APIpad**](https://github.com/sorevostudio/apipad) | A 5 MB alternative to Postman. |
 | [**devup**](https://github.com/sorevostudio/devup-cli) | One command sets up any dev environment: detects the stack, installs, starts databases. |
 
+### AI
+
+| | |
+|---|---|
+| [**Khaate**](https://github.com/sorevostudio/khaate) | An AI agent on Swiggy's MCP server that reads your food orders and talks you through your spending. |
+
 ### Learning
 
 | | |
